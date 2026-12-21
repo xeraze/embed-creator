@@ -1,9 +1,5 @@
 # Security Policy
 
-## About this repository
-
-Discord bot that posts embeds from JSON files, written in TypeScript.
-
 ## Supported Versions
 
 Only the latest code on the default branch receives security fixes. Older versions, forks and archived copies are provided as-is.
